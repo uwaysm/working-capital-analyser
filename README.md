@@ -1,8 +1,6 @@
 # Working Capital and Cash Conversion Analyser
 
-<!-- INLINE VIDEO URL -->
-
-[![Preview of the Working Capital and Cash Conversion Analyser dashboard](docs/media/demo-preview.gif)](docs/media/demo.mp4)
+https://github.com/user-attachments/assets/a211bef8-2fe6-4935-beda-0a337518f36f
 
 [▶ Watch the full demo with narration and captions (MP4, 1 min 21 sec)](docs/media/demo.mp4)
 
