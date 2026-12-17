@@ -1,0 +1,62 @@
+[
+  {
+    "id": "intro",
+    "action": "title",
+    "narration": "When you buy a business, how much working capital should the seller leave behind?",
+    "caption": ""
+  },
+  {
+    "id": "sample",
+    "action": "load_sample",
+    "narration": "Let's load three years of monthly balances for a fictional Perth wholesaler.",
+    "caption": "Three years of monthly balances from a Perth wholesaler"
+  },
+  {
+    "id": "days",
+    "action": "show_days",
+    "narration": "In December, customers took about forty nine days to pay. Stock sat for forty two days. The business paid suppliers after thirty one days.",
+    "caption": "49 days to collect, 42 days in stock, 31 days to pay"
+  },
+  {
+    "id": "cycle",
+    "action": "show_cycle",
+    "narration": "Allowing for that time to pay suppliers, cash stays tied up for nearly sixty days. That's eight days longer than average.",
+    "caption": "Cash tied up for 59.8 days against a 51.7-day average"
+  },
+  {
+    "id": "peg",
+    "action": "show_peg",
+    "narration": "The average over the past year gives us a target of about one point seven four million dollars. These two figures show the low and the high for that year.",
+    "caption": "A$1.74 million target, ranging from A$1,424,980 to A$2,280,040"
+  },
+  {
+    "id": "deal",
+    "action": "compare_offer",
+    "narration": "Suppose the buyer proposes one point eight million. With the same balance at closing, switching to the average would give the seller nearly fifty eight thousand dollars more.",
+    "caption": "Switching to the average adds A$57,678 for the seller"
+  },
+  {
+    "id": "seasonality",
+    "action": "show_seasons",
+    "narration": "Timing matters. Working capital peaks in November and falls to its lowest in January. Which month will the deal close?",
+    "caption": "Working capital typically peaks in November"
+  },
+  {
+    "id": "flags",
+    "action": "show_flags",
+    "narration": "Customers are taking longer to pay, and stock is up more than ten per cent on the previous quarter. I'd ask the seller which orders that extra stock will fill.",
+    "caption": "Ask the seller which orders justify the extra stock"
+  },
+  {
+    "id": "export",
+    "action": "download_excel",
+    "narration": "One click saves the report in Excel. The deal team can check every monthly figure and review the warning signs.",
+    "caption": "Six Excel sheets let the deal team check the figures"
+  },
+  {
+    "id": "outro",
+    "action": "credits",
+    "narration": "Explore the full project on GitHub. All the sample figures are fictional.",
+    "caption": ""
+  }
+]
